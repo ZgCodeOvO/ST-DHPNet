@@ -1,0 +1,13 @@
+name: abide
+batch_size: 32
+test_batch_size: 32
+val_batch_size: 32
+train_set: 0.7
+val_set: 0.1
+
+path: source/dataset/ABIDE_1/abide.npy 
+ec_path: source/dataset/ABIDE_1/abide_te_ec.npy
+
+stratified: True
+drop_last: False
+num_class: 2
